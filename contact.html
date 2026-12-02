@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Condensed:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <title>FMovies+</title>
+</head>
+<body class="loginPage">
+<nav id="header">
+    <div id="red">
+        <img width="300" height="100" src="FMovies_Logo.png" alt="Website Logo"/>
+        <button onclick="window.location.href='index.html'">Home</button>
+    </div>
+    <div id="blue">
+        <input id="search-input" type="text" placeholder="Search..">
+        <button onclick="window.location.href='about.html'">About</button>
+        <button onclick="window.location.href='login.html'">Sign Up or Log In</button>
+        <button onclick="window.location.href='contact.html'">Contact us</button>
+    </div>
+</nav>
+
+<div id="login-container">
+    <h1 style="text-decoration: underline;">Contact Us</h1>
+</br>
+    <form id="login-form" onsubmit="validateForm(event)">
+        <label for="name" >Full Name:</label>
+        <input type ="text" id="name" placeholder="Enter your full name" name="name">
+        <label for="username" >Username:</label>
+        <input type ="text" id="username" placeholder="Enter your username" name="username">
+        <label for="email" >Email Address:</label>
+        <input type ="email" id="email" placeholder="Enter your email" name="email">
+        <label for="phone" >Phone Number:</label>
+        <input type ="tel" id="phone" placeholder="Enter your phone number" name="phone">
+        <label for="conract-method" >Preferred Contact Method:</label>
+        <select name="contact-method" id="contact-method" required>
+            <option value="email">Email</option>
+            <option value="phone">Phone</option>
+            <option value="none">None</option>
+        </select>
+        <label for="message" >Message:</label>
+        <textarea name="message" id="message" placeholder="Enter your message here" required></textarea> 
+
+        <div id ="checkbox-nav">
+            <div id="subscribe-newsletter">
+                <input type="checkbox" id="subscribe" name="subscribe">
+                <label for="subscribe">Subscribe to our newsletter for updates</label>
+            </div>
+        </div>
+        
+        <button type="submit">Submit</button>
+    </form>
+</br>
+</div>
+
+
+<footer id="copyright">
+    <p><em><strong>Copyright © 2023 FMovies+. All rights reserved. <a href="https://www.ipoi.gov.ie/media/i52bg0uj/copyright-booklet-english.pdf">Private Policy</a></strong></em></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

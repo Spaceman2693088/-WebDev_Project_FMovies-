@@ -19,7 +19,7 @@
         <input id="search-input" type="text" placeholder="Search..">
         <button onclick="window.location.href='about.html'">About</button>
         <button onclick="window.location.href='login.html'">Sign Up or Log In</button>
-        <button onclick="window.location.href='list.html'">My List</button>
+        <button onclick="window.location.href='contact.html'">Contact us</button>
     
     </div>
 </nav>
@@ -27,14 +27,19 @@
 <div id="signup-container">
     <h1 style="text-decoration: underline;">Sign Up</h1>
 </br>
-    <form id="signup-form">
+    <form id="signup-form" onsubmit="validateForm(event)">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name">
         <label for="username">Username:</label>
         <input type="text" id="username" name="username" required>
         <label for="email">Email:</label>
-        <input type="email" id="email" name="email" required>
+        <input type="email" id="email" name="email">
         <label for="password">Password:</label>
         <input type="password" id="password" name="password" required>
-        <button type="submit">Sign Up</button>
+        <label for="confirm-password">Confirm Password:</label>
+        <input type="password" id="confirm-password" name="confirm-password" required>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" min="1900-01-01" max="2008-12-31" required>
         <div id="checkbox-nav">
             <div id="remember-me">
                 <input type="checkbox" id="remember-me" name="remember-me">
@@ -45,6 +50,7 @@
                 <label for="email">Receive Email Updates</label>
             </div>
         </div>
+        <button type="submit">Sign Up</button>
     </form>
     </br>
     <p>Have an account? <a href="login.html">Log In</a></p>
@@ -52,7 +58,6 @@
 <footer id="copyright">
     <p><em><strong>Copyright © 2023 FMovies+. All rights reserved. <a href="https://www.ipoi.gov.ie/media/i52bg0uj/copyright-booklet-english.pdf">Private Policy</a></strong></em></p>
 </footer>
-
-
+<script src="script.js"></script>
 </body>
 </html>
