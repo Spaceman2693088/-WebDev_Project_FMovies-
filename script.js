@@ -15,5 +15,5 @@ else{
         return;
     }
   }
-
+window.location.href = "thankyou.html";
 }
